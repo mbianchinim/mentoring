@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mentorialiderestrategico.com.br/sitemap.xml

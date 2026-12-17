@@ -16,7 +16,10 @@
     };
     if (map[type]) {
       el.href = map[type];
-      if (type === 'linkedin' || type === 'whatsapp' || type === 'instagram') {
+      if (type === 'linkedin') {
+        el.target = '_blank';
+        el.rel = 'me noopener noreferrer';
+      } else if (type === 'whatsapp' || type === 'instagram') {
         el.target = '_blank';
         el.rel = 'noopener noreferrer';
       }
